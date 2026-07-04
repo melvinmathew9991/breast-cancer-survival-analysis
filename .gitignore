@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local dataset (see README for download instructions) — not redistributed
+data/*.csv
+
+# Claude Code local tool config
+.claude/
